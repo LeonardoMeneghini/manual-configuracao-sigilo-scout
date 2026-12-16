@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de configuração e sigilo do Scout</title>
+<style>
+:root{--bg:#0f172a;--card:#111c33;--text:#e5edf9;--muted:#9fb3cc;--accent:#38bdf8;--border:#243656}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+main{max-width:880px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:2rem;line-height:1.2}h2{margin-top:2.2rem;border-bottom:1px solid var(--border);padding-bottom:.4rem}
+a{color:var(--accent)}blockquote{background:var(--card);border-left:4px solid var(--accent);margin:1rem 0;padding:.8rem 1rem;border-radius:0 8px 8px 0}
+code{background:#1e293b;padding:.1rem .35rem;border-radius:4px}
+table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left}
+th{background:var(--card)}.badge{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:.15rem .7rem;color:var(--muted);font-size:.85rem}
+footer{color:var(--muted);font-size:.9rem;margin-top:3rem;border-top:1px solid var(--border);padding-top:1rem}
+</style>
+</head>
+<body>
+<main>
+<p><span class="badge">Versão local · sem envio de dados</span></p>
+<h1>Manual de configuração e níveis de sigilo do Scout</h1>
+<p><strong>Versão:</strong> 15/12/2026</p>
+<p><strong>Finalidade:</strong> orientar o uso do Scout (Muse) com materiais comuns, confidenciais e sigilosos, reduzindo exposição indevida de dados pessoais, dados de saúde, processos judiciais ou administrativos confidenciais e atas de reuniões reservadas.</p>
+<blockquote><strong>Regra central:</strong> apagar depois ajuda, mas não transforma a conversa em ambiente sigiloso. Para sigilo de verdade, a proteção tem que existir <strong>antes</strong> do envio.</blockquote>
+<blockquote><strong>Recomendação essencial:</strong> Mas esta sessão não é criptografada de ponta a ponta. Numa Secure VM, as interações podem ser registradas e revisadas pela Meta para segurança, depuração e melhoria do produto, e as conversas podem contribuir para o desenvolvimento da IA, salvo se você desativar isso em Configurações &gt; Controles de dados. Apagar o arquivo depois não apaga necessariamente esses registros da plataforma.</blockquote>
+<h2>1. Como esta sessão trata os dados</h2>
+<ul><li>Esta sessão roda em uma <strong>Secure VM</strong> e <strong>não é criptografada de ponta a ponta</strong>.</li><li>Interações e ações podem ser <strong>registradas e revisadas pela Meta</strong> para segurança, depuração e melhoria do produto.</li><li>Conversas podem contribuir para o desenvolvimento da IA da Meta, salvo desativação em <strong>Configurações &gt; Controles de dados</strong>.</li><li>O Scout consegue apagar arquivos, cópias de trabalho, textos extraídos, documentos gerados e registros de memória sob seu controle no espaço de trabalho.</li><li>Apagar arquivos <strong>não garante</strong> a eliminação de registros da plataforma, histórico da conversa ou logs fora do controle do Scout.</li><li>Para apagar histórico e arquivos de forma ampla, use <strong>Configurações &gt; Controles de dados &gt; Redefinir</strong>, ciente de que isso apaga histórico, arquivos e tarefas ativas.</li></ul>
+<h3>Políticas e fontes oficiais (complementares)</h3>
+<ul><li><a href="https://muse.ai/privacy">Política de Privacidade do Muse</a></li><li><a href="https://muse.ai/terms">Termos de Serviço do Muse</a></li><li><a href="https://www.facebook.com/privacy/policy">Política de Privacidade da Meta</a></li><li><a href="https://www.facebook.com/legal/ai-terms">Termos de Serviço da Meta AI</a></li><li><a href="https://www.facebook.com/privacy/genai">Central de Privacidade — IA generativa</a></li><li><a href="https://www.facebook.com/privacy/policies/health/">Política de Saúde da Meta</a></li></ul>
+<p>As políticas oficiais prevalecem sobre este manual.</p>
+<h2>2. Níveis de sigilo</h2>
+<h3>Nível 1 — Verde: material comum ou público</h3>
+<p><strong>Exemplos:</strong> textos públicos, artigos publicados, material de aula, documentos sem dados pessoais, tarefas administrativas comuns.</p>
+<p><strong>Pode fazer:</strong></p>
+<ul><li>Enviar o material completo.</li><li>Pedir análise, resumo, edição e geração de arquivos.</li><li>Manter arquivos e memória para continuidade, se útil.</li></ul>
+<p><strong>Cuidados mínimos:</strong></p>
+<ul><li>Não incluir senhas, chaves, códigos ou dados bancários no chat.</li><li>Confirmar a finalidade quando houver qualquer dado pessoal.</li></ul>
+<h3>Nível 2 — Amarelo: confidencial com autorização clara</h3>
+<p><strong>Exemplos:</strong> manuscrito em revisão com autorização da revista/autores, documento interno não sigiloso, contrato ou relatório confidencial cuja política institucional permita uso de IA externa, dados pessoais estritamente necessários.</p>
+<p><strong>Antes de enviar:</strong></p>
+<ol><li>1. Confirmar <strong>autorização</strong> e compatibilidade com a política da instituição.</li><li>2. <strong>Anonimizar</strong>: remover nomes, CPF, RG, e-mail, telefone, endereço, nº de processo/ficha/prontuário, assinaturas e identificadores indiretos.</li><li>3. Enviar <strong>só os trechos necessários</strong>, não o dossiê completo.</li><li>4. Desativar o uso para treinamento em <strong>Configurações &gt; Controles de dados</strong>, quando aplicável.</li><li>5. Combinar explicitamente: finalidade, o que pode ser aberto/inspecionado, o que não deve ser salvo em memória e o que deve ser apagado ao final.</li></ol>
+<p><strong>Durante:</strong></p>
+<ul><li>O Scout não deve buscar informações externas sobre pessoas ou documentos sem autorização específica.</li><li>Não repetir identificadores desnecessários nas respostas.</li><li>Não compartilhar com terceiros nem publicar links sem autorização expressa.</li></ul>
+<p><strong>Depois:</strong></p>
+<ul><li>Apagar arquivo original, extrações, rascunhos e derivados sob controle do Scout.</li><li>Não registrar conteúdo confidencial em memória de longo prazo; registrar, no máximo, a preferência/procedimento.</li><li>Confirmar ao usuário o que foi apagado e o que não está sob controle do Scout.</li></ul>
+<h3>Nível 3 — Vermelho: sigilo estrito</h3>
+<p><strong>Exemplos:</strong> processo sob segredo de justiça, processo administrativo sigiloso, ata de reunião reservada, dado de saúde identificável, prontuário, exame médico real, informação sob dever profissional de sigilo, credenciais e segredos.</p>
+<p><strong>Regra:</strong> <strong>não enviar conteúdo identificável</strong> para esta conversa.</p>
+<p><strong>Alternativas seguras:</strong></p>
+<ul><li>Ferramenta aprovada pela instituição/órgão.</li><li>Processamento local, no equipamento autorizado.</li><li>Versão <strong>anonimizada ou sintética</strong>, só com a estrutura do problema e dados fictícios.</li><li>Perguntas genéricas de método, sem fatos identificáveis do caso.</li><li>Modelo fictício marcado como <strong>“TESTE — SEM VALIDADE”</strong>, quando a finalidade for auditoria/treinamento.</li></ul>
+<p><strong>Importante:</strong> se a divulgação externa já é proibida, apagar depois não desfaz a divulgação. A autorização e a norma aplicável decidem antes do envio.</p>
+<h2>3. Regra específica de LGPD adotada pelo Leonardo</h2>
+<p>Registrada em 15/12/2026:</p>
+<ul><li>Não abrir, inspecionar nem verificar autenticidade de documentos de saúde ou outros documentos pessoais sensíveis <strong>sem autorização explícita para essa finalidade específica</strong>.</li><li>Enviar um arquivo <strong>não</strong> autoriza inspeção além do combinado.</li><li>Na dúvida, <strong>perguntar antes de abrir</strong>.</li><li>Se um documento sensível for enviado por engano: não ler além do mínimo, não repetir identificadores, oferecer apagar imediatamente e apagar se ele pedir.</li></ul>
+<h2>4. Checklist antes de enviar qualquer material sensível</h2>
+<p>☐ Qual é o nível: verde, amarelo ou vermelho?</p>
+<p>☐ Tenho autorização para usar IA externa com este material?</p>
+<p>☐ A política da instituição/órgão permite?</p>
+<p>☐ Removi identificadores diretos e indiretos?</p>
+<p>☐ Estou enviando só o trecho necessário?</p>
+<p>☐ Desativei o uso para treinamento, se aplicável?</p>
+<p>☐ Combinei finalidade, limites de inspeção, memória e apagamento?</p>
+<p>☐ Há alternativa local ou aprovada que seja mais segura?</p>
+<p>Se qualquer resposta do nível vermelho for “não sei”, trate como vermelho até esclarecer.</p>
+<h2>5. Frases prontas para configurar o Scout</h2>
+<p>Use no início da tarefa:</p>
+<blockquote>“Nível amarelo. Você está autorizado a abrir somente este arquivo para [finalidade]. Não busque informações externas, não salve conteúdo em memória, não repita identificadores e apague o arquivo e os derivados ao final.”</blockquote>
+<blockquote>“Nível vermelho. Não vou enviar o documento. Vou descrever uma versão anonimizada/sintética e quero só ajuda de método.”</blockquote>
+<blockquote>“Não abra este arquivo ainda. Primeiro me diga o que você precisaria verificar e aguarde minha autorização.”</blockquote>
+<blockquote>“Apague o arquivo e todos os derivados sob seu controle e confirme o que foi removido.”</blockquote>
+<h2>6. Se algo sensível for enviado por engano</h2>
+<ol><li>1. Parar a tarefa.</li><li>2. Não abrir/inspecionar além do mínimo já inevitável.</li><li>3. Não repetir identificadores.</li><li>4. Apagar arquivo e derivados sob controle do Scout, se o usuário pedir.</li><li>5. Explicar o limite: histórico/logs da plataforma não são apagados pelo Scout no chat; o usuário pode usar <strong>Configurações &gt; Controles de dados</strong>.</li><li>6. Registrar a regra/preferência para não repetir, sem registrar o conteúdo sensível.</li></ol>
+<h2>7. Resumo de decisão</h2>
+<table>
+<tr><th>Situação</th><th>Decisão</th></tr>
+<tr><td>Público/comum</td><td>Enviar e trabalhar normalmente</td></tr>
+<tr><td>Confidencial com autorização</td><td>Anonimizar, minimizar, combinar limites, apagar depois</td></tr>
+<tr><td>Sigilo estrito/dado de saúde identificável</td><td>Não enviar; usar alternativa aprovada, local, anonimizada ou sintética</td></tr>
+<tr><td>Dúvida sobre autorização</td><td>Perguntar antes de abrir/enviar</td></tr>
+<tr><td>Enviado por engano</td><td>Parar, não inspecionar, apagar sob controle e orientar sobre controles da plataforma</td></tr>
+</table>
+<footer>Manual de configuração e sigilo do Scout — níveis verde, amarelo e vermelho. As políticas oficiais da Meta e do Muse prevalecem sobre este manual.</footer>
+</main>
+</body>
+</html>
